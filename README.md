@@ -1,4 +1,4 @@
-# DecemberClockHomework
+# DecemberClockHomework Processing(Ver4.５.8)
 # プロジェクト仕様書 (`Semi` ワークスペース)
 本ドキュメントでは、`sketch_261130e`（Arduino Nano 2サーボ時計）の完全な仕様、および同ワークスペース内の他スケッチ（`sketch_261130b`, `sketch_261130d`）の仕様をまとめます。
 ---
